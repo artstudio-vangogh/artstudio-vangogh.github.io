@@ -284,21 +284,8 @@ h4 { font-size: 1.05rem; }
 .tech-detail p { color: var(--text); font-size: 0.98rem; }
 .tech-detail span { display: inline-block; margin-top: 12px; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--gold); }
 
-/* ---------- Prices ---------- */
-.price { background: var(--panel); border-radius: var(--radius-lg); padding: 30px 28px; border: 1px solid var(--line); }
-.price h3 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
-.price .amount { font-family: var(--font-display); font-weight: 600; font-size: clamp(3.2rem, 7vw, 4.2rem); line-height: 1.05; margin: 12px 0 8px; color: var(--cream); }
-.price .amount small { font-family: var(--font-display); font-style: italic; font-size: 1.5rem; font-weight: 500; margin-left: 2px; color: var(--gold); }
-.price p:last-child { color: var(--muted); font-size: 0.95rem; }
-/* Featured price: the gold disc from the cards */
-.price-dark { background: var(--gold); border-color: var(--gold); }
-.price-dark h3, .price-dark .amount, .price-dark .amount small { color: var(--night); }
-.price-dark p:last-child { color: #2A3261; }
-.notes { display: grid; gap: 12px; margin-top: 16px; }
-.note { display: flex; align-items: center; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; font-size: 0.95rem; font-weight: 500; }
-.notes > :only-child { grid-column: 1 / -1; }
-.note svg { width: 24px; height: 24px; stroke-width: 1.5; flex: none; color: var(--gold); }
-.note-accent { border-color: var(--gold); color: var(--gold); font-weight: 600; }
+/* ---------- Price enquiry (#consultatie) ---------- */
+.ask .lead { margin-top: 14px; }
 .promo {
   margin-top: 16px; padding: 28px 24px; border-radius: var(--radius-lg); border: 1px solid var(--gold);
   background:
@@ -372,8 +359,6 @@ h4 { font-size: 1.05rem; }
   .hero { background-image: url(../img/swirl.webp); background-size: max(100%, 1500px) auto; }
   .gallery { grid-auto-columns: 40%; }
   .tech-grid { grid-template-columns: repeat(6, 1fr); }
-  .notes { grid-template-columns: repeat(2, 1fr); }
-  .cards-2 { grid-template-columns: repeat(2, 1fr); }
   .contact-list { grid-template-columns: repeat(2, 1fr); }
   .facts { grid-template-columns: repeat(4, 1fr); }
   .facts > div { border-top: 0; }

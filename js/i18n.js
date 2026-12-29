@@ -12,7 +12,7 @@ window.I18N = {
     'a11y.quick': 'Быстрые действия',
     'brand.sub': 'Художественная студия · Кишинёв',
     'nav.label': 'Меню',
-    'nav.about': 'О студии', 'nav.classes': 'Занятия', 'nav.prices': 'Цены', 'nav.events': 'Мероприятия', 'nav.contact': 'Контакты',
+    'nav.about': 'О студии', 'nav.classes': 'Занятия', 'nav.events': 'Мероприятия', 'nav.contact': 'Контакты',
 
     'hero.eyebrow': 'Художественная студия · Кишинёв · с 2016 года',
     'hero.tag': 'Живопись для всех',
@@ -20,7 +20,6 @@ window.I18N = {
     'hero.lead': 'Небольшие группы, индивидуальный подход, материалы включены.',
     'cta.trial': 'Записаться на занятие',
     'cta.classes': 'Смотреть техники',
-    'img.hero': 'Картина маслом на мольберте в студии',
 
     'facts.1': 'С 2016 года', 'facts.1d': 'одна из первых студий города',
     'facts.2': 'Более 15 техник', 'facts.2d': 'живопись, рисунок, прикладное искусство',
@@ -53,7 +52,7 @@ window.I18N = {
     't.mache': 'Папье-маше', 't.model': 'Техническое моделирование', 't.glass': 'Витраж', 't.textile': 'Роспись одежды',
     't.wood': 'Выжигание по дереву', 't.tapestry': 'Гобелен', 't.embroidery': 'Вышивка', 't.macrame': 'Макраме', 't.beads': 'Бисер',
     't.collage': 'Аппликация из экологичных материалов',
-    't.ceramic': 'Роспись по керамике', 't.candle': 'Расписанная свеча', 'cap.graphic': 'Графика', 'cap.beads': 'Макраме и бисер',
+    't.ceramic': 'Роспись по керамике', 't.candle': 'Расписанная свеча', 'cap.pen': 'Графика ручкой', 'cap.wcgraphic': 'Графика акварелью', 'cap.pencil': 'Графика карандашом', 'cap.beads': 'Макраме и бисер',
 
     'd.oil': 'Слои, терпение, глубина. Холст, который вы заберёте домой в раме.',
     'd.acrylic': 'Быстро сохнет и хорошо кроет. Картина на холсте за одно занятие.',
@@ -82,13 +81,10 @@ window.I18N = {
     'who.2': 'Подростки', 'who.2d': 'По выходным, после обеда.',
     'who.3': 'Взрослые', 'who.3d': 'В будни и по выходным.',
 
-    'pr.eyebrow': 'Цены',
-    'pr.title': 'Одна цена — любая техника.',
-    'pr.lead': 'Дети и взрослые. Материалы включены.',
-    'pr.2h': 'Занятие 2 часа', 'pr.2hd': 'Большинство техник.',
-    'pr.3h': 'Занятие 3 часа', 'pr.3hd': 'Масло, глина, выжигание.',
-    'lei': 'лей',
-    'pr.incl': 'Холст, краски, глина — всё есть в студии.',
+    'cta2.eyebrow': 'Цены',
+    'cta2.title': 'Позвоните — подскажем цену.',
+    'cta2.lead': 'Цена зависит от техники и длительности занятия. Позвоните или напишите — назовём точную.',
+    'cta2.call': 'Позвонить',
 
     'ev.eyebrow': 'Мероприятия',
     'ev.title': 'Для групп и особых случаев.',
@@ -138,7 +134,7 @@ window.I18N = {
     'a11y.quick': 'Quick actions',
     'brand.sub': 'Art studio · Chișinău',
     'nav.label': 'Menu',
-    'nav.about': 'About', 'nav.classes': 'Classes', 'nav.prices': 'Prices', 'nav.events': 'Events', 'nav.contact': 'Contact',
+    'nav.about': 'About', 'nav.classes': 'Classes', 'nav.events': 'Events', 'nav.contact': 'Contact',
 
     'hero.eyebrow': 'Art studio · Chișinău · since 2016',
     'hero.tag': 'Painting for everyone',
@@ -146,7 +142,6 @@ window.I18N = {
     'hero.lead': 'Small groups, one-to-one guidance, materials included.',
     'cta.trial': 'Book a lesson',
     'cta.classes': 'See the techniques',
-    'img.hero': 'Oil painting on an easel at the studio',
 
     'facts.1': 'Since 2016', 'facts.1d': 'one of the first studios in the city',
     'facts.2': 'Over 15 techniques', 'facts.2d': 'painting, drawing, applied arts',
@@ -179,7 +174,7 @@ window.I18N = {
     't.mache': 'Papier-mâché', 't.model': 'Technical model making', 't.glass': 'Stained glass', 't.textile': 'Painting on clothes',
     't.wood': 'Pyrography', 't.tapestry': 'Tapestry', 't.embroidery': 'Embroidery', 't.macrame': 'Macramé', 't.beads': 'Beadwork',
     't.collage': 'Collage with sustainable materials',
-    't.ceramic': 'Ceramic painting', 't.candle': 'Painted candle', 'cap.graphic': 'Drawing', 'cap.beads': 'Macramé and beadwork',
+    't.ceramic': 'Ceramic painting', 't.candle': 'Painted candle', 'cap.pen': 'Pen drawing', 'cap.wcgraphic': 'Watercolour drawing', 'cap.pencil': 'Pencil drawing', 'cap.beads': 'Macramé and beadwork',
 
     'd.oil': 'Layers, patience, depth. A canvas you take home framed.',
     'd.acrylic': 'Dries fast and covers well. A painting on canvas in a single session.',
@@ -208,13 +203,10 @@ window.I18N = {
     'who.2': 'Teenagers', 'who.2d': 'Weekend afternoons.',
     'who.3': 'Adults', 'who.3d': 'Weekdays and weekends.',
 
-    'pr.eyebrow': 'Prices',
-    'pr.title': 'One rate, any technique.',
-    'pr.lead': 'Children and adults. Materials included.',
-    'pr.2h': '2-hour session', 'pr.2hd': 'Most techniques.',
-    'pr.3h': '3-hour session', 'pr.3hd': 'Oil, clay, pyrography.',
-    'lei': 'lei',
-    'pr.incl': 'Canvas, paints, clay — everything is at the studio.',
+    'cta2.eyebrow': 'Prices',
+    'cta2.title': 'Call us for prices.',
+    'cta2.lead': 'The price depends on the technique and the length of the session. Call or message us and we\'ll tell you exactly.',
+    'cta2.call': 'Call us',
 
     'ev.eyebrow': 'Events',
     'ev.title': 'For groups and special occasions.',
