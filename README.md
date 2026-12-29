@@ -1,8 +1,8 @@
-# Artem Studio „Van Gogh”
+# Art Studio „Van Gogh”
 
-One-page site for Artem Studio „Van Gogh”, an art studio in Chișinău. Linked from the Instagram bio.
+One-page site for Art Studio „Van Gogh”, an art studio in Chișinău. Linked from the Instagram bio.
 
-- Live: https://artemstudio.github.io/
+- Live: https://artstudio-vangogh.github.io/
 - Direct language links: `?lang=ro`, `?lang=ru`, `?lang=en` (otherwise the visitor's phone language decides, with Romanian as the fallback)
 
 ## Structure

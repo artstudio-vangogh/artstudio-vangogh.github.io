@@ -2,10 +2,10 @@
 // Keys match the data-i18n attributes in the HTML.
 window.I18N = {
   ru: {
-    'meta.title': 'Artem Studio «Ван Гог» — художественная студия в Кишинёве',
+    'meta.title': 'Art Studio «Ван Гог» — художественная студия в Кишинёве',
     'meta.desc': 'Художественная студия в центре Кишинёва, с 2016 года. Живопись, рисунок и прикладное искусство для детей и взрослых в небольших группах. Материалы включены.',
     'a11y.skip': 'Перейти к содержанию',
-    'a11y.home': 'Artem Studio — в начало страницы',
+    'a11y.home': 'Art Studio — в начало страницы',
     'a11y.lang': 'Язык',
     'a11y.menuOpen': 'Открыть меню',
     'a11y.menuClose': 'Закрыть меню',
@@ -15,6 +15,7 @@ window.I18N = {
     'nav.about': 'О студии', 'nav.classes': 'Занятия', 'nav.prices': 'Цены', 'nav.events': 'Мероприятия', 'nav.contact': 'Контакты',
 
     'hero.eyebrow': 'Художественная студия · Кишинёв · с 2016 года',
+    'hero.tag': 'Живопись для всех',
     'hero.title': 'Живопись, рисунок и прикладное искусство — для детей и взрослых.',
     'hero.lead': 'Небольшие группы, индивидуальный подход, материалы включены.',
     'cta.trial': 'Записаться на бесплатное занятие',
@@ -117,16 +118,16 @@ window.I18N = {
     'ct.lead': 'Отвечаем в тот же день.',
     'ct.call': 'Телефон', 'ct.msg': 'Написать в', 'ct.email': 'Эл. почта', 'ct.fb': 'Страница студии',
 
-    'footer': '© 2026 Artem Studio «Ван Гог» · ул. Пушкина 5б, Кишинёв',
+    'footer': '© 2026 Art Studio «Ван Гог» · ул. Пушкина 5б, Кишинёв',
     'footer.top': 'Наверх ↑',
     'bar.call': 'Позвонить', 'bar.msg': 'Написать'
   },
 
   en: {
-    'meta.title': 'Artem Studio “Van Gogh” — Art Studio in Chișinău',
+    'meta.title': 'Art Studio “Van Gogh” — Art Studio in Chișinău',
     'meta.desc': 'Art studio in the centre of Chișinău, since 2016. Painting, drawing and applied arts for children and adults, in small groups. Materials included.',
     'a11y.skip': 'Skip to content',
-    'a11y.home': 'Artem Studio — top of page',
+    'a11y.home': 'Art Studio — top of page',
     'a11y.lang': 'Language',
     'a11y.menuOpen': 'Open menu',
     'a11y.menuClose': 'Close menu',
@@ -136,6 +137,7 @@ window.I18N = {
     'nav.about': 'About', 'nav.classes': 'Classes', 'nav.prices': 'Prices', 'nav.events': 'Events', 'nav.contact': 'Contact',
 
     'hero.eyebrow': 'Art studio · Chișinău · since 2016',
+    'hero.tag': 'Painting for everyone',
     'hero.title': 'Painting, drawing and applied arts, for children and adults.',
     'hero.lead': 'Small groups, one-to-one guidance, materials included.',
     'cta.trial': 'Book a free lesson',
@@ -238,7 +240,7 @@ window.I18N = {
     'ct.lead': 'We reply the same day.',
     'ct.call': 'Phone', 'ct.msg': 'Message on', 'ct.email': 'E-mail', 'ct.fb': 'Studio page',
 
-    'footer': '© 2026 Artem Studio “Van Gogh” · 5b Pușkin Street, Chișinău',
+    'footer': '© 2026 Art Studio “Van Gogh” · 5b Pușkin Street, Chișinău',
     'footer.top': 'Back to top ↑',
     'bar.call': 'Call', 'bar.msg': 'Message'
   }
