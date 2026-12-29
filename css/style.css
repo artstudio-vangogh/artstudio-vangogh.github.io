@@ -294,6 +294,7 @@ h4 { font-size: 1.05rem; }
 .price-dark p:last-child { color: #2A3261; }
 .notes { display: grid; gap: 12px; margin-top: 16px; }
 .note { display: flex; align-items: center; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; font-size: 0.95rem; font-weight: 500; }
+.notes > :only-child { grid-column: 1 / -1; }
 .note svg { width: 24px; height: 24px; stroke-width: 1.5; flex: none; color: var(--gold); }
 .note-accent { border-color: var(--gold); color: var(--gold); font-weight: 600; }
 .promo {
