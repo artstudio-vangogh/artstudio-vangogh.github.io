@@ -193,8 +193,6 @@ h4 { font-size: 1.05rem; }
 }
 .hero .lead { margin-top: 14px; color: var(--text); }
 .hero .actions { justify-content: center; }
-.badge { margin-top: 22px; font-size: 0.85rem; color: var(--muted); display: inline-flex; align-items: baseline; gap: 8px; }
-.badge b { color: var(--gold); font-weight: 600; letter-spacing: 0.04em; }
 
 .facts {
   margin-top: clamp(40px, 6vw, 72px); text-align: left;
@@ -233,6 +231,10 @@ h4 { font-size: 1.05rem; }
 .gallery li { scroll-snap-align: start; }
 .gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--night-3); }
 .gallery span { display: block; margin-top: 12px; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+/* Students strip: one fixed height, each photo keeps its own proportions */
+.gallery.strip { display: flex; scroll-snap-type: x proximity; }
+.gallery.strip li { flex: none; }
+.gallery.strip img { height: clamp(300px, 78vw, 380px); width: auto; max-width: none; aspect-ratio: auto; object-fit: initial; }
 .scroll-btns { display: none; gap: 8px; }
 .scroll-btn {
   width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold); background: transparent; color: var(--gold); cursor: pointer;
@@ -369,7 +371,7 @@ h4 { font-size: 1.05rem; }
 @media (min-width: 640px) {
   .hero { background-image: url(../img/swirl.webp); background-size: max(100%, 1500px) auto; }
   .gallery { grid-auto-columns: 40%; }
-  .tech-grid { grid-template-columns: repeat(5, 1fr); }
+  .tech-grid { grid-template-columns: repeat(6, 1fr); }
   .notes { grid-template-columns: repeat(2, 1fr); }
   .cards-2 { grid-template-columns: repeat(2, 1fr); }
   .contact-list { grid-template-columns: repeat(2, 1fr); }
@@ -390,7 +392,8 @@ h4 { font-size: 1.05rem; }
   .brand .lockup { width: 132px; }
   .about-grid { grid-template-columns: 0.8fr 1.2fr; gap: 72px; align-items: center; }
   .gallery { grid-auto-columns: 24%; }
-  .tech-grid { grid-template-columns: repeat(7, 1fr); gap: 12px; }
+  .tech-grid { grid-template-columns: repeat(9, 1fr); gap: 12px; }
+  .gallery.strip img { height: 420px; }
   .tech-detail { padding: 26px 30px; }
   .loc-grid { grid-template-columns: 1.3fr 1fr; gap: 48px; }
   .contact-list { grid-template-columns: repeat(3, 1fr); }

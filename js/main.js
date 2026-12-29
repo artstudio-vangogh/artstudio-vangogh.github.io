@@ -121,12 +121,17 @@
   });
 
   // ---------- Gallery scroll buttons (desktop only) ----------
-  var gallery = document.getElementById('gallery');
+  // Each pair of arrows scrolls the carousel in its own section.
   toArray(document.querySelectorAll('[data-scroll]')).forEach(function (b) {
+    var section = b.closest('section');
+    var track = section && section.querySelector('.gallery');
+    if (!track) return;
     b.addEventListener('click', function () {
-      var card = gallery.querySelector('li');
-      var step = card ? card.getBoundingClientRect().width + 14 : 300;
-      gallery.scrollBy({ left: step * Number(b.dataset.scroll), behavior: 'smooth' });
+      var card = track.querySelector('li');
+      var step = track.classList.contains('strip')
+        ? track.clientWidth * 0.7
+        : (card ? card.getBoundingClientRect().width + 14 : 300);
+      track.scrollBy({ left: step * Number(b.dataset.scroll), behavior: 'smooth' });
     });
   });
 
