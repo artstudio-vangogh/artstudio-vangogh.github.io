@@ -80,8 +80,8 @@ h4 { font-size: 1.05rem; }
 .lead { font-size: 1.0625rem; color: var(--muted); max-width: 56ch; text-wrap: pretty; }
 .lead b { color: var(--gold); font-weight: 600; }
 
-/* Brand lockup: one SVG (serif caps + hand-drawn signature), coloured by currentColor */
-.lockup { display: block; color: var(--gold); width: 100%; height: auto; aspect-ratio: 2015 / 890; fill: none; stroke: none; stroke-width: 0; overflow: visible; }
+/* Brand lockup: one SVG traced from the studio's logo, coloured by currentColor */
+.lockup { display: block; color: var(--gold); width: 100%; height: auto; aspect-ratio: 2715 / 1130; fill: none; stroke: none; stroke-width: 0; overflow: visible; }
 
 /* ---------- Buttons ---------- */
 .btn {
