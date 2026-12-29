@@ -104,12 +104,45 @@
   var detail = document.getElementById('tech-detail');
   var currentTile = tiles[0] || null;
 
+  // The photo is declared on the tile (data-photo = file stem in img/, data-photo-w = widths of the
+  // -640 and full variants) and only fetched once that tile is selected. Tiles without one keep the
+  // text-only panel.
+  function renderTechPhoto(alt) {
+    var photo = detail.querySelector('.tech-photo');
+    if (!photo) return;
+    var name = currentTile.getAttribute('data-photo');
+    detail.classList.toggle('has-photo', !!name);
+    if (!name) {
+      photo.hidden = true;
+      photo.removeAttribute('srcset');
+      photo.removeAttribute('src');
+      photo.removeAttribute('data-name');
+      photo.alt = '';
+      return;
+    }
+    if (photo.getAttribute('data-name') !== name) {
+      // A fresh element, so the previous technique's picture is not shown while the new one loads.
+      var next = photo.cloneNode(false);
+      var widths = (currentTile.getAttribute('data-photo-w') || '640 1200').split(' ');
+      var base = 'img/' + name;
+      next.hidden = false;
+      next.setAttribute('data-name', name);
+      next.style.objectPosition = currentTile.getAttribute('data-photo-pos') || '';
+      next.srcset = base + '-640.jpg ' + widths[0] + 'w, ' + base + '.jpg ' + widths[1] + 'w';
+      next.src = base + '-640.jpg';
+      photo.parentNode.replaceChild(next, photo);
+      photo = next;
+    }
+    photo.alt = alt;
+  }
+
   function renderTech() {
     if (!detail || !currentTile) return;
     var info = currentTile.parentNode.querySelector('.tech-info');
     var icon = currentTile.querySelector('use').getAttribute('href');
     detail.querySelector('use').setAttribute('href', icon);
     detail.querySelector('.tech-detail-body').innerHTML = info.innerHTML;
+    renderTechPhoto(info.querySelector('h3').textContent);
     tiles.forEach(function (tile) { tile.setAttribute('aria-pressed', String(tile === currentTile)); });
   }
 

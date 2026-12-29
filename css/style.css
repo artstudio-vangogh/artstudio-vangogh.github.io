@@ -279,6 +279,13 @@ h4 { font-size: 1.05rem; }
   background: var(--panel-solid); border: 1px solid var(--line);
   display: flex; gap: 18px; align-items: flex-start; min-height: 120px;
 }
+.tech-detail.has-photo { flex-wrap: wrap; }
+.tech-detail-body { flex: 1 1 0; min-width: 0; }
+.tech-photo {
+  order: -1; flex: 0 0 100%; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 6px; border: 1px solid var(--line); background: var(--night-3);
+}
+.tech-photo[hidden] { display: none; }
 .tech-detail > svg { width: 40px; height: 40px; stroke-width: 1.3; color: var(--gold); flex: none; margin-top: 4px; }
 .tech-detail h3 { font-family: var(--font-display); font-style: italic; font-weight: 600; font-size: 1.7rem; line-height: 1.15; color: var(--gold); margin-bottom: 6px; }
 .tech-detail p { color: var(--text); font-size: 0.98rem; }
@@ -385,6 +392,8 @@ h4 { font-size: 1.05rem; }
   .section-head { flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 40px; }
   .section-head .lead { max-width: 44ch; }
   .section-head .hint { flex: none; white-space: nowrap; }
+  .tech-detail.has-photo { flex-wrap: nowrap; gap: 22px; }
+  .tech-photo { order: 0; flex: none; width: 280px; }
 }
 @media (min-width: 960px) {
   .nav { display: flex; gap: 30px; }
