@@ -284,8 +284,6 @@ h4 { font-size: 1.05rem; }
 .tech-detail p { color: var(--text); font-size: 0.98rem; }
 .tech-detail span { display: inline-block; margin-top: 12px; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--gold); }
 
-/* ---------- Price enquiry (#consultatie) ---------- */
-.ask .lead { margin-top: 14px; }
 .promo {
   margin-top: 16px; padding: 28px 24px; border-radius: var(--radius-lg); border: 1px solid var(--gold);
   background:

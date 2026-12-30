@@ -81,10 +81,6 @@ window.I18N = {
     'who.2': 'Подростки', 'who.2d': 'По выходным, после обеда.',
     'who.3': 'Взрослые', 'who.3d': 'В будни и по выходным.',
 
-    'cta2.eyebrow': 'Цены',
-    'cta2.title': 'Позвоните — подскажем цену.',
-    'cta2.lead': 'Цена зависит от техники и длительности занятия. Позвоните или напишите — назовём точную.',
-    'cta2.call': 'Позвонить',
 
     'ev.eyebrow': 'Мероприятия',
     'ev.title': 'Для групп и особых случаев.',
@@ -203,10 +199,6 @@ window.I18N = {
     'who.2': 'Teenagers', 'who.2d': 'Weekend afternoons.',
     'who.3': 'Adults', 'who.3d': 'Weekdays and weekends.',
 
-    'cta2.eyebrow': 'Prices',
-    'cta2.title': 'Call us for prices.',
-    'cta2.lead': 'The price depends on the technique and the length of the session. Call or message us and we\'ll tell you exactly.',
-    'cta2.call': 'Call us',
 
     'ev.eyebrow': 'Events',
     'ev.title': 'For groups and special occasions.',
